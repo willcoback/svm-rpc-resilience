@@ -1,0 +1,44 @@
+{
+  "name": "@will/svm-rpc-resilience",
+  "version": "0.1.0",
+  "description": "A lightweight Solana RPC reliability SDK with endpoint failover, transaction retries, diagnostics, and testable transports.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "svm-rpc-doctor": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run --coverage",
+    "test:unit": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "keywords": [
+    "solana",
+    "rpc",
+    "web3js-v2",
+    "reliability",
+    "wallet-adapter",
+    "observability"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@solana/web3.js": "^2.0.0 || ^3.0.0-0"
+  },
+  "peerDependenciesMeta": {
+    "@solana/web3.js": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.3",
+    "@vitest/coverage-v8": "^3.2.4",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.4"
+  }
+}
